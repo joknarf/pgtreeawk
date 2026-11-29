@@ -79,12 +79,13 @@ Use watch utility to follow process tree:
 
 
 ## Install
-FYI, the `pgtreeawk/pgtree` is standalone and can be directly copied/used anywhere without any installation.
+FYI, the `pgtreeawk/pgtree` is standalone and can be directly copied/used anywhere without any installation (interactive mode needs `selector` file)
 
-install using git:
+install using famous plugin manager [thefly](https://github.com/joknarf/thefly):
 ```
-# git clone https://github.com/joknarf/pgtreeawk
+# fly add joknarf/pgtreeawk
 ```
+
 or use your prefered method according to your OS:
 
 ```
